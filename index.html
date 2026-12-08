@@ -76,7 +76,7 @@
       }
     }, 3000);
   </script>
-  <link rel="stylesheet" href="./style.css?v=24">
+  <link rel="stylesheet" href="./style.css?v=26">
 </head>
 <body>
 
@@ -400,7 +400,7 @@
         </div>
         <hr class="rule reveal-item" data-reveal="line">
 
-        <div class="certs__grid stagger">
+        <div class="certs__grid stagger" id="certifications-grid">
           <article class="cert-card reveal-item" data-reveal="scale">
             <div class="cert-card__top">
               <span class="project-card__badge">DataCamp</span>
@@ -512,6 +512,14 @@
               <a class="btn btn--secondary project-card__btn" href="./assets/cert-sti-ai-seminar.png" target="_blank" rel="noopener noreferrer" aria-label="Open STI College Lucena AI seminar certificate image in a new tab">Image &#8599;</a>
             </div>
           </article>
+        </div>
+        <div class="certs__actions" id="certifications-actions" hidden>
+          <div class="certs__peek" aria-hidden="true"><span></span><span></span></div>
+          <p class="certs__hint" id="certifications-hint"></p>
+          <button type="button" class="btn btn--secondary certs__toggle" id="certifications-toggle" aria-expanded="false" aria-controls="certifications-grid" aria-describedby="certifications-hint">
+            <span id="certifications-toggle-label">View all certifications</span>
+            <svg class="certs__chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
         </div>
       </section>
 
@@ -772,6 +780,6 @@
     </svg>
   </button>
 
-  <script src="./script.js?v=24"></script>
+  <script src="./script.js?v=26"></script>
 </body>
 </html>

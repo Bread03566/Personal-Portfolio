@@ -1946,8 +1946,40 @@ const initCopyEmail = () => {
   });
 };
 
+/** Show the latest three certificates, with an option to expand the full list. */
+const initCertificatesToggle = () => {
+  const grid = document.getElementById('certifications-grid');
+  const button = document.getElementById('certifications-toggle');
+  const actions = document.getElementById('certifications-actions');
+  const label = document.getElementById('certifications-toggle-label');
+  const hint = document.getElementById('certifications-hint');
+  if (!grid || !button || !actions || !label || !hint) return;
+
+  const extraCards = Array.from(grid.querySelectorAll('.cert-card')).slice(3);
+  if (extraCards.length === 0) return;
+
+  const moreText = `${extraCards.length} more ${extraCards.length === 1 ? 'certification' : 'certifications'} to explore`;
+  hint.textContent = moreText;
+  extraCards.forEach((card, index) => {
+    card.hidden = true;
+    card.style.setProperty('--cert-enter', String(index));
+  });
+  actions.hidden = false;
+
+  button.addEventListener('click', () => {
+    const expanded = button.getAttribute('aria-expanded') !== 'true';
+    extraCards.forEach((card) => { card.hidden = !expanded; });
+    grid.classList.toggle('is-expanded', expanded);
+    actions.classList.toggle('is-expanded', expanded);
+    button.setAttribute('aria-expanded', String(expanded));
+    label.textContent = expanded ? 'Show fewer certifications' : 'View all certifications';
+    hint.textContent = expanded ? 'All certifications shown' : moreText;
+  });
+};
+
 document.addEventListener('DOMContentLoaded', () => {
   window.__motionReady = true;
+  initCertificatesToggle();
   initCopyEmail();
   initMotionPolish();
   initSidebarToggle();
