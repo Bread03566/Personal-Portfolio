@@ -373,6 +373,24 @@
               <a class="btn btn--secondary project-card__btn" href="https://bread03566.github.io/Examnesia/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Examnesia live site (opens in a new tab)">Live site &#8599;</a>
             </div>
           </article>
+
+          <article class="project-card reveal-item" data-reveal="scale">
+            <span class="project-card__badge">Browser Game</span>
+            <div class="project-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="5" y="3" width="14" height="15" rx="3" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M5 10h14M12 3v7M8 18l-3 3m11-3 3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="8.5" cy="14" r="1" fill="currentColor"/>
+                <circle cx="15.5" cy="14" r="1" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3 class="project-card__title">The Last Train</h3>
+            <p class="project-card__desc">A short interactive mystery set in an empty railway station at 12:13 AM. Explore five connected locations, collect a staff key, and choose one of three endings. Built with HTML, CSS, and vanilla JavaScript.</p>
+            <div class="project-card__actions">
+              <button type="button" class="btn btn--primary project-card__btn" data-dialog-open="dialog-last-train" aria-haspopup="dialog">View details</button>
+              <a class="btn btn--secondary project-card__btn" href="https://bread03566.github.io/Last-Stop-12-13/" target="_blank" rel="noopener noreferrer" aria-label="Play The Last Train (opens in a new tab)">Play game &#8599;</a>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -383,6 +401,34 @@
         <hr class="rule reveal-item" data-reveal="line">
 
         <div class="certs__grid stagger">
+          <article class="cert-card reveal-item" data-reveal="scale">
+            <div class="cert-card__top">
+              <span class="project-card__badge">DataCamp</span>
+              <time class="cert-card__date" datetime="2026-11-30">Nov 2026</time>
+            </div>
+            <div class="cert-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="9" r="5" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M9.5 13.5 8 21l4-2 4 2-1.5-7.5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="cert-card__title">Intermediate Python for Developers</h3>
+            <p class="cert-card__meta">Statement of Accomplishment &middot; 2 hrs &middot; #50,389,711</p>
+            <div class="project-card__actions">
+              <button
+                type="button"
+                class="btn btn--primary project-card__btn"
+                data-cert-open
+                data-cert-title="Intermediate Python for Developers"
+                data-cert-issuer="DataCamp &middot; Completed Nov 30, 2026 &middot; Credential #50,389,711"
+                data-cert-src="./assets/cert-datacamp-intermediate-python.pdf"
+                data-cert-type="pdf"
+                aria-haspopup="dialog"
+              >View certificate</button>
+              <a class="btn btn--secondary project-card__btn" href="./assets/cert-datacamp-intermediate-python.pdf" target="_blank" rel="noopener noreferrer" aria-label="Open DataCamp Intermediate Python for Developers certificate PDF in a new tab">PDF &#8599;</a>
+            </div>
+          </article>
+
           <article class="cert-card reveal-item" data-reveal="scale">
             <div class="cert-card__top">
               <span class="project-card__badge">DataCamp</span>
@@ -638,6 +684,38 @@
         </div>
       </dialog>
 
+
+      <dialog class="aces-dialog" id="dialog-last-train" aria-labelledby="dialog-last-train-title">
+        <div class="aces-dialog__head">
+          <h2 class="aces-dialog__title" id="dialog-last-train-title">The Last Train</h2>
+          <button type="button" class="aces-dialog__close" data-dialog-close aria-label="Close details">&times;</button>
+        </div>
+        <dl class="detail">
+          <div class="detail__row">
+            <dt>Overview</dt>
+            <dd>A browser mystery where you wake at an empty railway station at 12:13 AM. Read each scene, explore the station, and decide how the story ends.</dd>
+          </div>
+          <div class="detail__row">
+            <dt>Key features</dt>
+            <dd>
+              <ul class="detail__list">
+                <li>Five connected locations and three endings</li>
+                <li>Inventory and choices that depend on collected items</li>
+                <li>Explanations for locked choices and a route back to safety</li>
+                <li>Keyboard controls and focus management between scenes</li>
+                <li>Restart to explore another route</li>
+              </ul>
+            </dd>
+          </div>
+          <div class="detail__row">
+            <dt>Built with</dt>
+            <dd>HTML, CSS, vanilla JavaScript, ES modules, and Node.js built-in tests</dd>
+          </div>
+        </dl>
+        <div class="project-card__actions">
+          <a class="btn btn--primary project-card__btn" href="https://bread03566.github.io/Last-Stop-12-13/" target="_blank" rel="noopener noreferrer" aria-label="Play The Last Train (opens in a new tab)">Play game &#8599;</a>
+        </div>
+      </dialog>
 
       <dialog class="aces-dialog cert-dialog" id="cert-dialog" aria-labelledby="cert-dialog-title">
         <div class="aces-dialog__head">
